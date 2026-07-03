@@ -1,0 +1,139 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Our Little Universe</title>
+  <link rel="stylesheet" href="styles.css" />
+</head>
+<body>
+  <div class="page-glow"></div>
+  <div class="stars" aria-hidden="true"></div>
+
+  <header class="site-header">
+    <a class="logo" href="#home" aria-label="Our Little Universe home">✦ Our Little Universe</a>
+    <nav class="nav-links" aria-label="Main navigation">
+      <a href="#countdown">Countdown</a>
+      <a href="#memories">Memories</a>
+      <a href="#letters">Letters</a>
+    </nav>
+    <button class="music-button" id="musicButton" type="button" aria-pressed="false">Play song</button>
+  </header>
+
+  <main>
+    <section class="hero" id="home">
+      <div class="hero-card reveal-on-load">
+        <p class="eyebrow">For Clara, from Yigit</p>
+        <h1>Hi Askim, welcome back to our little universe.</h1>
+        <p class="hero-text">
+          Last year I counted the days until you came back. This year, I wanted to make the waiting feel softer,
+          sweeter, and full of little places where I can remind you how loved you are.
+        </p>
+        <div class="hero-actions">
+          <a class="primary-button" href="#countdown">Start the journey</a>
+          <a class="secondary-button" href="#letters">Open the letter vault</a>
+        </div>
+      </div>
+    </section>
+
+    <section class="section countdown-section" id="countdown">
+      <div class="section-heading">
+        <p class="eyebrow">Until I see you again</p>
+        <h2>Every second is bringing us closer.</h2>
+      </div>
+
+      <div class="countdown-card" aria-live="polite">
+        <div class="time-box">
+          <span id="days">00</span>
+          <small>Days</small>
+        </div>
+        <div class="time-box">
+          <span id="hours">00</span>
+          <small>Hours</small>
+        </div>
+        <div class="time-box">
+          <span id="minutes">00</span>
+          <small>Minutes</small>
+        </div>
+        <div class="time-box">
+          <span id="seconds">00</span>
+          <small>Seconds</small>
+        </div>
+      </div>
+
+      <p class="countdown-message" id="countdownMessage">Loading our little countdown...</p>
+    </section>
+
+    <section class="section memories-section" id="memories">
+      <div class="section-heading">
+        <p class="eyebrow">Memory map</p>
+        <h2>Little stars from our story.</h2>
+        <p>
+          Each card opens a small memory, promise, or thought. You can change every word in <code>memories.js</code>.
+        </p>
+      </div>
+
+      <div class="progress-wrap" aria-label="Memory progress">
+        <div class="progress-topline">
+          <span id="progressText">0 memories opened</span>
+          <button class="text-button" id="resetProgress" type="button">Reset</button>
+        </div>
+        <div class="progress-track">
+          <div class="progress-bar" id="progressBar"></div>
+        </div>
+      </div>
+
+      <div class="memory-grid" id="memoryGrid"></div>
+    </section>
+
+    <section class="section photo-section" id="photo">
+      <div class="polaroid">
+        <div class="photo-placeholder">
+          <span>Add your favourite photo here</span>
+        </div>
+        <p>Replace this with a real photo later: <code>assets/photos/us.jpg</code></p>
+      </div>
+      <div class="photo-copy">
+        <p class="eyebrow">A tiny promise</p>
+        <h2>When distance feels heavy, come back here.</h2>
+        <p>
+          This page is a reminder that love can still feel close, even when the map says otherwise.
+          You are not waiting alone. I am waiting with you.
+        </p>
+      </div>
+    </section>
+
+    <section class="section letters-section" id="letters">
+      <div class="section-heading">
+        <p class="eyebrow">Letter vault</p>
+        <h2>Open one whenever your heart needs it.</h2>
+      </div>
+
+      <div class="letter-list" id="letterList"></div>
+    </section>
+
+    <section class="section finale-section" id="finale">
+      <div class="finale-card">
+        <p class="eyebrow">Final little note</p>
+        <h2>You are finally home in every version of my heart.</h2>
+        <p>
+          I made this because I love you. Not just in the big, dramatic ways, but in the small daily ways too —
+          in every good morning, every countdown, every memory, and every future plan I cannot wait to share with you.
+        </p>
+        <button class="primary-button" id="heartRain" type="button">Make it rain hearts</button>
+      </div>
+    </section>
+  </main>
+
+  <footer class="site-footer">
+    <p>Made with love by Yigit.</p>
+  </footer>
+
+  <audio id="backgroundMusic" loop preload="metadata">
+    <source src="assets/audio/your-song.mp3" type="audio/mpeg" />
+  </audio>
+
+  <script src="memories.js"></script>
+  <script src="script.js"></script>
+</body>
+</html>
